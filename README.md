@@ -4,7 +4,7 @@
 
 <h1 align="center">Bridgeport</h1>
 
-> **Archived.** I'm not working on this project anymore.
+> **Archived.** I replaced this with a newer app called Apple Core, which started from Bridgeport's code, and I shut down my own Bridgeport server in August 2026. Apple Core has since been retired too, and [iMCP+](https://github.com/oliverames/iMCP-plus) is what I work on now.
 
 <p align="center">
   <strong>Personal MCP gateway for Mac-local connectors.</strong>
