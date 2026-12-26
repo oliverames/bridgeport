@@ -1,18 +1,37 @@
-# Bridgeport
-
 <p align="center">
   <img src="Resources/AppIcon.iconset/icon_128x128.png" alt="Bridgeport app icon" width="96" height="96">
 </p>
+
+<h1 align="center">Bridgeport</h1>
+
+> **Archived.** I'm not working on this project anymore.
 
 <p align="center">
   <strong>Personal MCP gateway for Mac-local connectors.</strong>
 </p>
 
-Bridgeport is a macOS 26 Tahoe menu bar utility and LaunchAgent daemon that turns this Mac into a personal MCP gateway. It discovers local stdio MCP servers from the tools already installed on the Mac, runs them on demand, and exposes them as authenticated local or Cloudflare-routed MCP endpoints.
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-26%2B-f5a542?style=flat-square" alt="macOS 26 or later">
+  <a href="https://github.com/oliverames/bridgeport/releases/latest">
+    <img src="https://img.shields.io/github/v/release/oliverames/bridgeport?style=flat-square&color=f5a542" alt="Release">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-GPL--3.0-f5a542?style=flat-square" alt="GPL-3.0 license">
+  </a>
+  <a href="https://www.buymeacoffee.com/oliverames">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee">
+  </a>
+</p>
+
+---
+
+Bridgeport is a Mac menu bar app that lets AI assistants use the tools installed on your Mac. It runs on macOS 26 Tahoe as a menu bar utility and LaunchAgent daemon that turns the Mac into a personal MCP (Model Context Protocol) gateway. It discovers local stdio MCP servers from the tools already installed, runs them on demand and exposes them as authenticated local or Cloudflare-routed MCP endpoints.
+
+## Why this exists
 
 Bridgeport is intended for connectors that need this Mac, local app data, local credentials, or inexpensive personal hosting. URL-only MCP servers are skipped because they already have hosted equivalents.
 
-> **Release status:** Source builds and a signed, notarized DMG are available from the GitHub releases. See [Releasing Bridgeport](RELEASING.md) for verification and release details.
+A signed, notarized DMG is available from the [GitHub releases](https://github.com/oliverames/bridgeport/releases), or you can build from source as shown under [Quick Start](#quick-start). See [Releasing Bridgeport](RELEASING.md) for verification and release details.
 
 ## What It Does
 
@@ -424,3 +443,20 @@ CI and release publication are separate workflows. CI runs tests, a release buil
 ## License
 
 [GPL-3.0](LICENSE). Copyright Oliver Ames.
+
+---
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/oliverames">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee">
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    Built by <a href="https://ames.consulting">Oliver Ames</a> in Vermont
+    &bull; <a href="https://github.com/oliverames">GitHub</a>
+    &bull; <a href="https://linkedin.com/in/oliverames">LinkedIn</a>
+    &bull; <a href="https://bsky.app/profile/oliverames.bsky.social">Bluesky</a>
+  </sub>
+</p>
